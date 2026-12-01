@@ -1,0 +1,203 @@
+{
+  "info": {
+    "name": "Gestao de Residuos",
+    "schema": "https://getpostman.com"
+  },
+  "item": [
+    {
+      "name": "Usuarios",
+      "item": [
+        {
+          "name": "Login",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"maria.oliveira@email.com\",\n  \"senha\": \"senha123\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/login",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["login"]
+            }
+          }
+        },
+        {
+          "name": "Criar Usuario",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nome\": \"Carlos Pereira\",\n  \"email\": \"carlos.pereira@email.com\",\n  \"senha\": \"senha123\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/usuarios",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["usuarios"]
+            }
+          }
+        },
+        {
+          "name": "Listar Usuarios",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/usuarios",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["usuarios"]
+            }
+          }
+        },
+        {
+          "name": "Atualizar Usuario",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"nome\": \"Maria Oliveira Atualizada\",\n  \"email\": \"maria.novo@email.com\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/usuarios/1",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["usuarios", "1"]
+            }
+          }
+        },
+        {
+          "name": "Excluir Usuario",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/usuarios/4",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["usuarios", "4"]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Ocorrencias",
+      "item": [
+        {
+          "name": "Criar Ocorrencia",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"usuarioId\": 1,\n  \"local\": \"Rua das Flores, 250\",\n  \"tipoResiduo\": \"Eletrônico\",\n  \"nivelRisco\": \"Alto\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/ocorrencias",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["ocorrencias"]
+            }
+          }
+        },
+        {
+          "name": "Listar Ocorrencias",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/ocorrencias",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["ocorrencias"]
+            }
+          }
+        },
+        {
+          "name": "Atualizar Ocorrencia",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"local\": \"Avenida Osmar Contato, 120\",\n  \"tipoResiduo\": \"Eletrônico\",\n  \"nivelRisco\": \"Medio\",\n  \"status\": \"Tratado\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/ocorrencias/1",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["ocorrencias", "1"]
+            }
+          }
+        },
+        {
+          "name": "Excluir Ocorrencia",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/ocorrencias/5",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["ocorrencias", "5"]
+            }
+          }
+        },
+        {
+          "name": "Resumo Residuos Tratados",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:3000/resumo",
+              "protocol": "http",
+              "host": ["localhost"],
+              "port": "3000",
+              "path": ["resumo"]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
