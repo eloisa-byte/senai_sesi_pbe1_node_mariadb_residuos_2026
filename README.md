@@ -73,8 +73,6 @@ O servidor iniciará na porta **3000** com a mensagem:
 
 ## Prints dos Testes
 
-> **Nota:** Substitua os caminhos abaixo pelos prints das suas requisições funcionando no Thunder Client, Insomnia ou Postman.
-
 ### Cadastro e Listagem de Usuários
 ![Teste Usuarios](./docs/criar_usuarios.jpg)
 ![Teste Usuarios](./docs/listar_usuarios.jpg)
