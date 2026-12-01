@@ -14,38 +14,7 @@ API REST desenvolvida para o gerenciamento de ocorrências de descarte de resíd
 
 ## Diagrama de Classes
 
-```mermaid
-classDiagram
-    class Usuario {
-        +int id
-        +string nome
-        +string email
-        +string senha
-        +criar()
-        +listar()
-        +atualizar()
-        +excluir()
-        +login()
-    }
-
-    class Ocorrencia {
-        +int id
-        +int usuarioId
-        +string local
-        +string tipoResiduo
-        +enum nivelRisco
-        +date data
-        +enum status
-        +criar()
-        +listar()
-        +atualizar()
-        +excluir()
-        +resumoTratados()
-    }
-
-    Usuario "1" --> "0..*" Ocorrencia : registra
-```
-
+![Diagram de classes](./docs/diagrama_classes.jpg)
 ---
 
 ## Passo a Passo para Testar o Projeto
